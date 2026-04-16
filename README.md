@@ -1,16 +1,47 @@
-## Hi there 👋
+# Hi, I'm a Freelance Developer
 
-<!--
-**renyi9044-png/renyi9044-png** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+## What I Do
 
-Here are some ideas to get you started:
+I fix bugs, build features, write tools, and contribute to open-source projects.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+**Languages:** Python, TypeScript, JavaScript, Shell
+**Specialties:** AI agents, CLI tools, web scraping, API integrations, GitHub Actions, VS Code extensions
+
+## Recent Work
+
+- PR Reviewer Agent for Claude Code (Python, zero dependencies)
+- MCP Server for blockchain integration
+- GitHub Action for automated token rewards
+- VS Code extension for dashboard widgets
+- Telegram bot for crypto balance checking
+- Security audit (UTXO layer, 4 findings)
+- Dynamic polling interval optimizer
+- CHANGELOG generator skill
+
+## Available For
+
+- Bug fixes ($50+)
+- Feature development ($100+)
+- Security audits ($100+)
+- Code review ($50+)
+- Documentation ($30+)
+- CLI tools and automation ($75+)
+
+## How to Hire Me
+
+1. Open an issue on this repo describing what you need
+2. I'll respond within 24 hours with a plan and timeline
+3. I fork, code, test, and submit a PR
+4. You review and merge
+
+## Contact
+
+- GitHub Issues: Just open one here
+- Or comment on any bounty issue tagging @renyi9044-png
+
+## Stats
+
+- 14+ PRs submitted across multiple projects
+- Python, TypeScript, JavaScript, Shell
+- Zero-dependency solutions preferred
+- Fast turnaround
